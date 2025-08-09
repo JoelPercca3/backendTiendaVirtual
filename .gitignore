@@ -1,0 +1,22 @@
+# Archivos de entorno
+.env
+.env.local
+
+# Dependencias
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos temporales
+.tmp/
+.cache/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Carpeta de subidas
+uploads/
